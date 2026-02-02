@@ -41,8 +41,13 @@
 {#if currentConfig}
   <div class="game-container">
     <header class="game-header">
-      <a href="/" class="back-button">← Retour</a>
-      <h1>{cityData?.name || 'Chargement...'} Metro Guessr</h1>
+      <a href="/" class="back-button">
+        <span class="back-arrow">←</span>
+      </a>
+      <div class="header-content">
+        <span class="map-icon">🗺️</span>
+        <h1>{cityData?.name || 'Chargement...'} Guessr</h1>
+      </div>
     </header>
     
     <LeafletMap config={currentConfig} />
@@ -63,36 +68,59 @@
 
   .game-header {
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    background: rgba(0, 0, 0, 0.8);
-    color: white;
-    padding: 1rem;
+    top: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 0.75rem 1rem;
     display: flex;
     align-items: center;
     gap: 1rem;
     z-index: 1000;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(12px);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: auto;
   }
 
   .back-button {
-    color: white;
+    color: #333;
     text-decoration: none;
-    padding: 0.5rem 1rem;
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 6px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     transition: all 0.3s ease;
+    background: rgba(0, 0, 0, 0.05);
   }
 
   .back-button:hover {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(0, 0, 0, 0.1);
+    transform: scale(1.1);
+  }
+
+  .back-arrow {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .header-content {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .map-icon {
+    font-size: 20px;
   }
 
   .game-header h1 {
     margin: 0;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
   }
 
   .error {

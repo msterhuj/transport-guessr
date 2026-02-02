@@ -150,8 +150,10 @@
         const leaflet = (window as any).L;
         if (!leaflet) return;
 
-        // Centrer la carte sur la ville
-        map = leaflet.map(mapElement).setView(cityData.center, cityData.zoom);
+        // Centrer la carte sur la ville (sans contrôles de zoom)
+        map = leaflet.map(mapElement, { 
+            zoomControl: false 
+        }).setView(cityData.center, cityData.zoom);
 
         // Utiliser CartoDB Light (style minimal)
         leaflet.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
@@ -197,7 +199,7 @@
 
 <style>
     @import 'leaflet/dist/leaflet.css';
-    
+
     .map-container {
         position: absolute;
         top: 0;
