@@ -1,0 +1,485 @@
+{
+	"type": "FeatureCollection",
+	"features": [
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.693399896154198, 48.12155677340307], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6933998961541978, "lat": 48.12155677340307 },
+				"gml_id": "metro_station.3",
+				"objectid": 3,
+				"ligne": "a",
+				"ordre": 3,
+				"nom": "Pontchaillou",
+				"x_cc48": 1350821.8,
+				"y_cc48": 7224146.62,
+				"x_wgs84": -1.6933998,
+				"y_wgs84": 48.1215567
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.687599521435668, 48.118137095453406], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6875995214356685, "lat": 48.118137095453406 },
+				"gml_id": "metro_station.4",
+				"objectid": 4,
+				"ligne": "a",
+				"ordre": 4,
+				"nom": "Anatole France",
+				"x_cc48": 1351229.7,
+				"y_cc48": 7223740.86,
+				"x_wgs84": -1.6875995,
+				"y_wgs84": 48.118137
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.675451563635616, 48.09754273012921], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6754515636356158, "lat": 48.09754273012921 },
+				"gml_id": "metro_station.9",
+				"objectid": 9,
+				"ligne": "a",
+				"ordre": 9,
+				"nom": "Jacques Cartier",
+				"x_cc48": 1351993.65,
+				"y_cc48": 7221400.44,
+				"x_wgs84": -1.6754515,
+				"y_wgs84": 48.0975427
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.660359569274799, 48.08643718686836], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6603595692747994, "lat": 48.08643718686836 },
+				"gml_id": "metro_station.13",
+				"objectid": 13,
+				"ligne": "a",
+				"ordre": 13,
+				"nom": "Triangle",
+				"x_cc48": 1353041.03,
+				"y_cc48": 7220099.93,
+				"x_wgs84": -1.6603595,
+				"y_wgs84": 48.0864371
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.644572973092827, 48.087490354525315], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.644572973092827, "lat": 48.087490354525315 },
+				"gml_id": "metro_station.15",
+				"objectid": 15,
+				"ligne": "a",
+				"ordre": 15,
+				"nom": "La Poterie",
+				"x_cc48": 1354221.95,
+				"y_cc48": 7220145.89,
+				"x_wgs84": -1.6445729,
+				"y_wgs84": 48.0874903
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.639116239858818, 48.12212919727574], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6391162398588182, "lat": 48.12212919727574 },
+				"gml_id": "metro_station.28",
+				"objectid": 28,
+				"ligne": "b",
+				"ordre": 13,
+				"nom": "Beaulieu - Universit\u00e9",
+				"x_cc48": 1354859.3,
+				"y_cc48": 7223965.71,
+				"x_wgs84": -1.639116,
+				"y_wgs84": 48.122129
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.6644679513093, 48.12509314665989], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6644679513093004, "lat": 48.12509314665989 },
+				"gml_id": "metro_station.25",
+				"objectid": 25,
+				"ligne": "b",
+				"ordre": 10,
+				"nom": "Gros-Ch\u00eane",
+				"x_cc48": 1352995.41,
+				"y_cc48": 7224408.45,
+				"x_wgs84": -1.664467,
+				"y_wgs84": 48.125093
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.651501727989418, 48.12411328035213], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.651501727989418, "lat": 48.12411328035213 },
+				"gml_id": "metro_station.27",
+				"objectid": 27,
+				"ligne": "b",
+				"ordre": 12,
+				"nom": "Joliot-Curie - Chateaubriand",
+				"x_cc48": 1353952.26,
+				"y_cc48": 7224241.43,
+				"x_wgs84": -1.651501,
+				"y_wgs84": 48.124113
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.703929178721928, 48.121240642235904], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.7039291787219282, "lat": 48.121240642235904 },
+				"gml_id": "metro_station.2",
+				"objectid": 2,
+				"ligne": "a",
+				"ordre": 2,
+				"nom": "Villejean-Universit\u00e9",
+				"x_cc48": 1350037.27,
+				"y_cc48": 7224159.28,
+				"x_wgs84": -1.7039291,
+				"y_wgs84": 48.1212406
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.672244857165508, 48.10384711144076], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6722448571655084, "lat": 48.10384711144076 },
+				"gml_id": "metro_station.8",
+				"objectid": 8,
+				"ligne": "a",
+				"ordre": 8,
+				"nom": "Gares",
+				"x_cc48": 1352274.5,
+				"y_cc48": 7222085.62,
+				"x_wgs84": -1.6722448,
+				"y_wgs84": 48.1038471
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.674816061008462, 48.08767907152577], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6748160610084617, "lat": 48.08767907152577 },
+				"gml_id": "metro_station.11",
+				"objectid": 11,
+				"ligne": "a",
+				"ordre": 11,
+				"nom": "Henri Fr\u00e9ville",
+				"x_cc48": 1351974.44,
+				"y_cc48": 7220302.91,
+				"x_wgs84": -1.674816,
+				"y_wgs84": 48.087679
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.654278296487971, 48.08773187767509], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6542782964879712, "lat": 48.08773187767509 },
+				"gml_id": "metro_station.14",
+				"objectid": 14,
+				"ligne": "a",
+				"ordre": 14,
+				"nom": "Le Blosne",
+				"x_cc48": 1353501.91,
+				"y_cc48": 7220216.27,
+				"x_wgs84": -1.6542782,
+				"y_wgs84": 48.0877318
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.682154320522402, 48.105890393251116], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6821543205224017, "lat": 48.105890393251116 },
+				"gml_id": "metro_station.20",
+				"objectid": 20,
+				"ligne": "b",
+				"ordre": 5,
+				"nom": "Colombier",
+				"x_cc48": 1351551.69,
+				"y_cc48": 7222357.12,
+				"x_wgs84": -1.682154,
+				"y_wgs84": 48.10589
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.67994990366883, 48.11475584510254], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.67994990366883, "lat": 48.11475584510254 },
+				"gml_id": "metro_station.23",
+				"objectid": 23,
+				"ligne": "b",
+				"ordre": 8,
+				"nom": "Sainte-Anne",
+				"x_cc48": 1351775.34,
+				"y_cc48": 7223331.03,
+				"x_wgs84": -1.679949,
+				"y_wgs84": 48.114755
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.711260787248823, 48.12129906763593], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.7112607872488226, "lat": 48.12129906763593 },
+				"gml_id": "metro_station.1",
+				"objectid": 1,
+				"ligne": "a",
+				"ordre": 1,
+				"nom": "J.F. Kennedy",
+				"x_cc48": 1349492.89,
+				"y_cc48": 7224199.07,
+				"x_wgs84": -1.7112607,
+				"y_wgs84": 48.121299
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.674418421371197, 48.09347968655579], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6744184213711972, "lat": 48.09347968655579 },
+				"gml_id": "metro_station.10",
+				"objectid": 10,
+				"ligne": "a",
+				"ordre": 10,
+				"nom": "Clemenceau",
+				"x_cc48": 1352043.09,
+				"y_cc48": 7220944.86,
+				"x_wgs84": -1.6744184,
+				"y_wgs84": 48.0934796
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.628022970062454, 48.1271460277789], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6280229700624538, "lat": 48.1271460277789 },
+				"gml_id": "metro_station.29",
+				"objectid": 29,
+				"ligne": "b",
+				"ordre": 14,
+				"nom": "Atalante",
+				"x_cc48": 1355717.09,
+				"y_cc48": 7224472.89,
+				"x_wgs84": -1.628022,
+				"y_wgs84": 48.127146
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.66778473168769, 48.0864014304361], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6677847316876904, "lat": 48.0864014304361 },
+				"gml_id": "metro_station.12",
+				"objectid": 12,
+				"ligne": "a",
+				"ordre": 12,
+				"nom": "Italie",
+				"x_cc48": 1352481.19,
+				"y_cc48": 7220148.01,
+				"x_wgs84": -1.6679,
+				"y_wgs84": 48.0865643
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.698391520302554, 48.096516510704475], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6983915203025544, "lat": 48.096516510704475 },
+				"gml_id": "metro_station.17",
+				"objectid": 17,
+				"ligne": "b",
+				"ordre": 2,
+				"nom": "La Courrouze",
+				"x_cc48": 1350280.79,
+				"y_cc48": 7221391.02,
+				"x_wgs84": -1.698399,
+				"y_wgs84": 48.096522
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.679181916159258, 48.10975921702333], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6791819161592585, "lat": 48.10975921702333 },
+				"gml_id": "metro_station.6",
+				"objectid": 6,
+				"ligne": "a",
+				"ordre": 6,
+				"nom": "R\u00e9publique",
+				"x_cc48": 1351798.72,
+				"y_cc48": 7222773.05,
+				"x_wgs84": -1.6791819,
+				"y_wgs84": 48.1097592
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.676828502616624, 48.10546044883768], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6768285026166236, "lat": 48.10546044883768 },
+				"gml_id": "metro_station.7",
+				"objectid": 7,
+				"ligne": "a",
+				"ordre": 7,
+				"nom": "Charles de Gaulle",
+				"x_cc48": 1351944.66,
+				"y_cc48": 7222285.35,
+				"x_wgs84": -1.6768285,
+				"y_wgs84": 48.1054604
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.672090348271766, 48.10421227498991], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.672090348271766, "lat": 48.10421227498991 },
+				"gml_id": "metro_station.21",
+				"objectid": 21,
+				"ligne": "b",
+				"ordre": 6,
+				"nom": "Gares",
+				"x_cc48": 1352288.44,
+				"y_cc48": 7222125.45,
+				"x_wgs84": -1.67209,
+				"y_wgs84": 48.104212
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.657300263105149, 48.12939463750451], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6573002631051488, "lat": 48.12939463750451 },
+				"gml_id": "metro_station.26",
+				"objectid": 26,
+				"ligne": "b",
+				"ordre": 11,
+				"nom": "Les Gayeulles",
+				"x_cc48": 1353556.86,
+				"y_cc48": 7224853.6,
+				"x_wgs84": -1.6573,
+				"y_wgs84": 48.129394
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.620061335878704, 48.13149294959686], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.620061335878704, "lat": 48.13149294959686 },
+				"gml_id": "metro_station.30",
+				"objectid": 30,
+				"ligne": "b",
+				"ordre": 15,
+				"nom": "Cesson - Viasilva",
+				"x_cc48": 1356337.6,
+				"y_cc48": 7224919.81,
+				"x_wgs84": -1.620061,
+				"y_wgs84": 48.131492
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.703620119459677, 48.092046767002806], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.7036201194596772, "lat": 48.092046767002806 },
+				"gml_id": "metro_station.16",
+				"objectid": 16,
+				"ligne": "b",
+				"ordre": 1,
+				"nom": "Saint-Jacques - Ga\u00eet\u00e9",
+				"x_cc48": 1349862.33,
+				"y_cc48": 7220918.05,
+				"x_wgs84": -1.70362,
+				"y_wgs84": 48.092046
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.680508939603472, 48.11452469248018], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.680508939603472, "lat": 48.11452469248018 },
+				"gml_id": "metro_station.5",
+				"objectid": 5,
+				"ligne": "a",
+				"ordre": 5,
+				"nom": "Sainte-Anne",
+				"x_cc48": 1351732.24,
+				"y_cc48": 7223307.9,
+				"x_wgs84": -1.6805089,
+				"y_wgs84": 48.1145246
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.692651376870508, 48.10505928984579], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6926513768705076, "lat": 48.10505928984579 },
+				"gml_id": "metro_station.19",
+				"objectid": 19,
+				"ligne": "b",
+				"ordre": 4,
+				"nom": "Mabilais",
+				"x_cc48": 1350765.84,
+				"y_cc48": 7222312.38,
+				"x_wgs84": -1.692651,
+				"y_wgs84": 48.105059
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.670766442761264, 48.11865948106765], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6707664427612636, "lat": 48.11865948106765 },
+				"gml_id": "metro_station.24",
+				"objectid": 24,
+				"ligne": "b",
+				"ordre": 9,
+				"nom": "Jules Ferry",
+				"x_cc48": 1352484.1,
+				"y_cc48": 7223722.82,
+				"x_wgs84": -1.670766,
+				"y_wgs84": 48.118659
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.706477722462073, 48.10121213568345], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.706477722462073, "lat": 48.10121213568345 },
+				"gml_id": "metro_station.18",
+				"objectid": 18,
+				"ligne": "b",
+				"ordre": 3,
+				"nom": "Cleunay",
+				"x_cc48": 1349715.83,
+				"y_cc48": 7221924.57,
+				"x_wgs84": -1.706407,
+				"y_wgs84": 48.101002
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "coordinates": [-1.676272759514947, 48.11061626227932], "type": "Point" },
+			"properties": {
+				"geo_point_2d": { "lon": -1.6762727595149474, "lat": 48.11061626227932 },
+				"gml_id": "metro_station.22",
+				"objectid": 22,
+				"ligne": "b",
+				"ordre": 7,
+				"nom": "Saint-Germain",
+				"x_cc48": 1352020.72,
+				"y_cc48": 7222855.02,
+				"x_wgs84": -1.676272,
+				"y_wgs84": 48.110616
+			}
+		}
+	]
+}
